@@ -5,7 +5,7 @@ toc: false
 
 ::: {.profile-header}
 ::: {.profile-left}
-![](../images/equipo/gerardo.jpg){.profile-photo-large}
+![](../images/equipo/gerardo.jpeg){.profile-photo-large}
 
 ::: {.profile-links}
 [✉](mailto:gerardo.dirzo@posgrado.ecologia.edu.mx)
