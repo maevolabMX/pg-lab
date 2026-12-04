@@ -9,6 +9,7 @@ toc: false
 
 ::: {.profile-links}
 [✉](mailto:gerardo.dirzo@posgrado.ecologia.edu.mx)
+[Google Scholar](https://scholar.google.com/citations?user=Ll0c8wsAAAAJ&hl=es&oi=sra)
 :::
 :::
 
@@ -16,9 +17,9 @@ toc: false
 **PhD Student**  
 Instituto de Ecología, A.C. (INECOL)
 
-*Interests:* [Bats]{.profile-tag} [Mammals]{.profile-tag} [Macroecology]{.profile-tag}
+*Interests:* [Bats]{.profile-tag} [Community Ecology]{.profile-tag} [Macroecology]{.profile-tag} [Evolution]{.profile-tag}
 
-I am a biologist from FCB-UAEM, where I modeled the niche and distribution of the Volcano Rabbit (*Romerolagus diazi*) at different spatial scales. I obtained my Master's degree at CIByC-UAEM, where I assessed niche conservatism in the genus *Rhogeessa* (Chiroptera). My PhD research at INECOL focuses on assessing the relationship between Grinnellian and Eltonian niche breadth and patterns of richness and geographic distribution of phyllostomid bats.
+I am a biologist (FCB-UAEM) with a master’s degree (CIByC-UAEM), where I first developed an interest in mammals and the study of their ecological niches. My doctoral research at INECOL explores how the Grinnellian (climatic) and Eltonian (dietary) niches relate with patterns of co-occurrence (geographic coexistence) and geographic distribution of phyllostomid bats.
 
 ### Education
 

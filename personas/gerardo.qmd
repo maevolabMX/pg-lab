@@ -9,6 +9,7 @@ toc: false
 
 ::: {.profile-links}
 [✉](mailto:gerardo.dirzo@posgrado.ecologia.edu.mx)
+[Google Scholar](https://scholar.google.com/citations?user=Ll0c8wsAAAAJ&hl=es&oi=sra)
 :::
 :::
 
@@ -16,9 +17,9 @@ toc: false
 **Estudiante de Doctorado**  
 Instituto de Ecología, A.C. (INECOL)
 
-*Intereses:* [Murciélagos]{.profile-tag} [Mamíferos]{.profile-tag} [Macroecología]{.profile-tag}
+*Intereses:* [Murciélagos]{.profile-tag} [Ecología de comunidades]{.profile-tag} [Macroecología]{.profile-tag} [Evolución]{.profile-tag}
 
-Biólogo de la FCB-UAEM, donde modeló el nicho y distribución del Zacatuche (*Romerolagus diazi*) a distintas escalas espaciales. Obtuvo su maestría en el CIByC-UAEM, donde evaluó el conservadurismo de nicho del género *Rhogeessa* (Chiroptera). Actualmente su investigación doctoral se enfoca en evaluar la relación entre la amplitud de nicho Grinnelliano y Eltoniano con los patrones de riqueza y distribución geográfica de murciélagos filostómidos.
+Es biólogo por la  FCB-UAEM y maestro en ciencias por el CIByC-UAEM, donde inició su gusto por los mamíferos y estudiar sus nichos ecológicos. Mi investigación doctoral en el INECOL consiste en evaluar la relación entre los nichos Grinnelliano (climático) y Eltoniano (dietario) con los patrones de co-ocurrencia y distribución geográfica de murciélagos filostómidos.
 
 ### Educación
 
