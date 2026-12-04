@@ -32,7 +32,7 @@ Instituto de Ecología, A.C. (INECOL)
 
 Mammalogist and conservation scientist specializing in the ecology and evolution of small mammals.
 
-[✉](mailto:luisd@ciencias.unam.mx) · [luisdva.github.io](https://luisdva.github.io/)
+[✉](mailto:luisd@ciencias.unam.mx) · [Google Scholar](https://scholar.google.com/citations?&user=Ii0dP6kAAAAJ) · [luisdva.github.io](https://luisdva.github.io/)
 
 [View full profile →](personas/luis.html)
 :::
@@ -129,7 +129,7 @@ Her doctoral research focuses on dietary specialization and its relationship wit
 :::
 
 ::: {.team-card}
-![](images/equipo/gerardo.jpg){.team-photo}
+![](images/equipo/gerardo.jpeg){.team-photo}
 
 ### Gerardo Dirzo Uribe
 **PhD Student**  
@@ -141,21 +141,6 @@ Studies the relationship between Grinnellian and Eltonian niches with the co-occ
 [✉](mailto:gerardo.dirzo@posgrado.ecologia.edu.mx)
 
 [View full profile →](personas/gerardo.html)
-:::
-
-::: {.team-card}
-![](images/equipo/kevin.jpg){.team-photo}
-
-### Kevin Lopez Reyes
-**PhD Student**  
-Facultad de Ciencias, UNAM (Yucatán)  
-*Interests:* Herpetology · Ecological niche · Species richness gradients
-
-Studies evolutionary, ecological and geographical drivers of species richness in Spiny Lizards (*Sceloporus*).
-
-[✉](mailto:lopezreyes.ka@gmail.com)
-
-[View full profile →](personas/kevin.html)
 :::
 
 ::: {.team-card}
@@ -197,6 +182,21 @@ Studies knowledge gaps in bat functional traits and their effect on macroecologi
 ## Alumni
 
 ::: {.team-grid}
+
+::: {.team-card}
+![](images/equipo/kevin.jpg){.team-photo}
+
+### Kevin Lopez Reyes
+**PhD Student (2026)**  
+Facultad de Ciencias, UNAM (Yucatán)  
+*Interests:* Herpetology · Ecological niche · Species richness gradients
+
+Studies evolutionary, ecological and geographical drivers of species richness in Spiny Lizards (*Sceloporus*).
+
+[✉](mailto:lopezreyes.ka@gmail.com)
+
+[View full profile →](personas/kevin.html)
+:::
 
 ::: {.team-card}
 ![](images/equipo/monse.jpg){.team-photo}

@@ -9,6 +9,7 @@ toc: false
 
 ::: {.profile-links}
 [✉](mailto:luisd@ciencias.unam.mx)  
+[Google Scholar](https://scholar.google.com/citations?&user=Ii0dP6kAAAAJ)  
 [luisdva.github.io](https://luisdva.github.io/)
 :::
 :::

@@ -32,7 +32,7 @@ Instituto de Ecología, A.C. (INECOL)
 
 Mastozóologo y científico de la conservación especializado en la ecología y evolución de mamíferos pequeños.
 
-[✉](mailto:luisd@ciencias.unam.mx) · [luisdva.github.io](https://luisdva.github.io/)
+[✉](mailto:luisd@ciencias.unam.mx) · [Google Scholar](https://scholar.google.com/citations?&user=Ii0dP6kAAAAJ) · [luisdva.github.io](https://luisdva.github.io/)
 
 [Ver perfil completo →](personas/luis.html)
 :::
@@ -129,7 +129,7 @@ Su investigación doctoral se enfoca en las dimensiones de la especialización d
 :::
 
 ::: {.team-card}
-![](images/equipo/gerardo.jpg){.team-photo}
+![](images/equipo/gerardo.jpeg){.team-photo}
 
 ### Gerardo Dirzo Uribe
 **Estudiante de Doctorado**  
@@ -141,21 +141,6 @@ Estudia la relación entre los nichos Grinnelliano y Eltoniano con los patrones 
 [✉](mailto:gerardo.dirzo@posgrado.ecologia.edu.mx)
 
 [Ver perfil completo →](personas/gerardo.html)
-:::
-
-::: {.team-card}
-![](images/equipo/kevin.jpg){.team-photo}
-
-### Kevin Lopez Reyes
-**Estudiante de Doctorado**  
-Facultad de Ciencias, UNAM (Yucatán)  
-*Intereses:* Herpetología · Nicho ecológico · Gradientes de riqueza
-
-Estudia los factores evolutivos, ecológicos y geográficos que determinan los patrones de riqueza de lagartijas espinosas (*Sceloporus*).
-
-[✉](mailto:lopezreyes.ka@gmail.com)
-
-[Ver perfil completo →](personas/kevin.html)
 :::
 
 ::: {.team-card}
@@ -197,6 +182,21 @@ Estudia los vacíos de conocimiento en los rasgos funcionales de murciélagos y 
 ## Alumni
 
 ::: {.team-grid}
+
+::: {.team-card}
+![](images/equipo/kevin.jpg){.team-photo}
+
+### Kevin Lopez Reyes
+**Doctorado (2026)**  
+Facultad de Ciencias, UNAM (Yucatán)  
+*Intereses:* Herpetología · Nicho ecológico · Gradientes de riqueza
+
+Estudia los factores evolutivos, ecológicos y geográficos que determinan los patrones de riqueza de lagartijas espinosas (*Sceloporus*).
+
+[✉](mailto:lopezreyes.ka@gmail.com)
+
+[Ver perfil completo →](personas/kevin.html)
+:::
 
 ::: {.team-card}
 ![](images/equipo/monse.jpg){.team-photo}
